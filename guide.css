@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: url('https://img.freepik.com/premium-photo/background-money_196038-562.jpg?w=2000')
+    center / cover no-repeat;
+  z-index: -2;
+}
+.bank-link-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 50px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.6s ease-out;
+}
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -40%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+.bank-link-container h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 30px;
+}
+.bank-form-group {
+  margin-bottom: 20px;
+}
+.bank-form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #2d3748;
+}
+.bank-form-group input,
+.bank-form-group select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #f7fafc;
+  transition: all 0.3s ease;
+}
+.bank-form-group input::placeholder {
+  color: #a0aec0;
+}
+.bank-form-group input:focus,
+.bank-form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+}
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+}
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+button:active {
+  transform: translateY(0);
+}
+button a {
+  display: block;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .bank-link-container {
+    padding: 35px 30px;
+    max-width: calc(100% - 40px);
+  }
+  .bank-link-container h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bank-link-container {
+    padding: 30px 20px;
+    border-radius: 16px;
+  }
+
+  .bank-link-container h2 {
+    font-size: 22px;
+  }
+
+  .bank-form-group input,
+  .bank-form-group select {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  button a {
+    font-size: 14px;
+  }
+}

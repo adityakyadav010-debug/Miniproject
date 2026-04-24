@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - CASH CRAFT</title>
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <nav class="header">
+    <div class="container">
+      <div class="header-left">
+        <div class="logo">CC</div>
+        <h1>CASH CRAFT</h1>
+          <div class="prof">
+            <h5>My Profile</h5>
+            <div class="myprof">A</div>
+          </div>
+      </div>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="guide.html">BankSync</a>
+        <a href="home.html">About</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+ <main class="container" style="max-width: 600px; margin: 50px auto; font-family: 'Arial', sans-serif; color: #333;">
+    <h2 style="text-align: center; color: #2c3e50;">Contact Us</h2>
+    <p style="text-align: center; font-size: 16px; line-height: 1.6;">
+        Have questions or need help? Email us at 
+        <a href="mailto:support@budgetbuddy.com" style="color: #3498db; text-decoration: none;">support@budgetbuddy.com</a> 
+        or fill out the form below:
+    </p>
+
+    <form class="contact-form" style="background: #f9f9f9; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+      
+        <label for="name" style="font-weight: bold;">Name:</label><br>
+        <input type="text" id="name" name="name" required 
+               style="width: 100%; padding: 10px; margin: 8px 0 20px 0; border: 1px solid #ccc; border-radius: 5px;">
+
+        <label for="email" style="font-weight: bold;">Email:</label><br>
+        <input type="email" id="email" name="email" required 
+               style="width: 100%; padding: 10px; margin: 8px 0 20px 0; border: 1px solid #ccc; border-radius: 5px;">
+
+        <label for="message" style="font-weight: bold;">Message:</label><br>
+        <textarea id="message" name="message" rows="5" required 
+                  style="width: 100%; padding: 10px; margin: 8px 0 20px 0; border: 1px solid #ccc; border-radius: 5px; resize: vertical;"></textarea>
+
+        <button type="submit" class="btn btn-primary" 
+                style="width: 100%; background-color: #3498db; color: #fff; border: none; padding: 12px; font-size: 16px; border-radius: 5px; cursor: pointer; transition: background 0.3s;">
+            Send Message
+        </button>
+    </form>
+</main>
+
+<style>
+    .btn-primary:hover {
+        background-color: #2980b9;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+
+</body> 
+</html> 
